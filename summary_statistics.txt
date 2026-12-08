@@ -1,0 +1,111 @@
+NUMERIC SUMMARY (clean file; HbA1c is diabetes stays only; DoseValue is in each medicine's own unit)
+                     count  missing    mean  median      sd    min     max
+Age                 1200.0        0   56.35   58.00   15.22   18.0    94.0
+Systolic            1178.0       22  119.97  120.00   14.49   92.0   166.0
+Diastolic           1179.0       21   72.81   73.00   10.17   52.0   113.0
+HeartRate           1187.0       13   81.16   81.00   11.13   48.0   121.0
+WeightKg            1186.0       14   68.08   67.45   13.50   32.0   118.3
+HeightCm            1192.0        8  161.33  161.00    9.10  136.0   186.0
+HbA1c                186.0     1014    8.47    8.55    1.41    5.9    12.1
+ComorbidityCount    1189.0       11    2.15    2.00    1.57    0.0     8.0
+PriorAdmissions12M  1200.0        0    0.94    1.00    1.08    0.0     7.0
+LengthOfStayDays    1200.0        0    7.85    7.00    4.38    1.0    28.0
+DoseValue           1181.0       19  240.35   75.00  399.31    1.0  2000.0
+
+Sex
+          n     %
+Sex              
+Male    621  51.7
+Female  573  47.8
+NaN       6   0.5
+
+Diagnosis
+                          n     %
+Diagnosis                        
+Type 2 Diabetes         203  16.9
+Hypertension            174  14.5
+Stroke                  159  13.2
+Pneumonia               149  12.4
+COPD                    144  12.0
+Heart Failure           143  11.9
+Asthma                  125  10.4
+Chronic Kidney Disease  103   8.6
+
+HospitalSite
+                n     %
+HospitalSite           
+Pune          578  48.2
+Nagpur        387  32.2
+Nashik        235  19.6
+
+TreatmentOutcome
+                    n     %
+TreatmentOutcome           
+Improved          807  67.2
+Stable            296  24.7
+Worsened           97   8.1
+
+DischargeDisposition
+                        n     %
+DischargeDisposition           
+Home                  796  66.3
+Home care             166  13.8
+Rehabilitation        136  11.3
+Transferred            66   5.5
+Died                   36   3.0
+
+FollowUpBooked
+                  n     %
+FollowUpBooked           
+Yes             895  74.6
+No              305  25.4
+
+Readmitted30Days
+                     n     %
+Readmitted30Days            
+No                1056  88.0
+Yes                142  11.8
+NaN                  2   0.2
+
+Median length of stay by diagnosis
+Diagnosis
+Asthma                     3.0
+Hypertension               4.0
+Type 2 Diabetes            6.0
+Pneumonia                  7.0
+Chronic Kidney Disease     8.0
+COPD                      10.0
+Heart Failure             11.0
+Stroke                    12.0
+
+Readmission rate by diagnosis (%)
+Diagnosis
+Asthma                     4.0
+Hypertension               6.3
+Pneumonia                  9.5
+Type 2 Diabetes           10.8
+Stroke                    11.3
+Chronic Kidney Disease    12.7
+COPD                      18.8
+Heart Failure             22.4
+
+Median LOS overall: 7.0
+
+Dose unit per medicine
+PrimaryMedication
+Amlodipine                    [mg]
+Amoxicillin-clavulanate       [mg]
+Aspirin                       [mg]
+Atorvastatin                  [mg]
+Bisoprolol                    [mg]
+Budesonide                   [mcg]
+Ceftriaxone                   [mg]
+Clopidogrel                   [mg]
+Furosemide                    [mg]
+Glimepiride                   [mg]
+Insulin glargine           [units]
+Metformin                     [mg]
+Salbutamol                   [mcg]
+Sevelamer                     [mg]
+Telmisartan                   [mg]
+Tiotropium                   [mcg]
